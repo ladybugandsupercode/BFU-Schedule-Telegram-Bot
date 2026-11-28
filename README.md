@@ -1,37 +1,37 @@
 # 🎓 BFU Schedule Bot
 
-Telegram-бот для мгновенного получения актуального расписания занятий студентов БФУ им. И. Канта. Проект создан как ответ на неудобство официального сайта: здесь нет лишней рекламы, навигация занимает одну секунду, а данные всегда под рукой в любимом мессенджере.
+A Telegram bot providing instant access to up-to-date class schedules for students of BFU Im. Kant. This project was created as a direct response to the inconvenience of the official website: no ads, one-second navigation, and data always at your fingertips in your favorite messenger.
 
-## ✨ Почему студенты выбирают этот бот
+## ✨ Why Students Choose This Bot
 
--   **Скорость.** Расписание открывается за 0.3 секунды без перезагрузок страниц и капчи
--   **Точность.** Полные ФИО преподавателей, номеров пар, аудиторий и информация о подгруппах — всё в одном сообщении
--   **Надёжность.** Официальная интеграция с API университета + многоуровневое кэширование. Даже если сервер БФУ недоступен, бот покажет последние сохранённые данные с честным предупреждением
--   **Комфорт.** Двуязычный интерфейс (🇷🇺/🇬🇧), адаптивное меню и поддержка любых дат: сегодня, завтра, неделя или произвольный день в прошлом и будущем
--   **Бесплатно навсегда.** Никаких подписок, скрытых платежей или ограничений по количеству запросов
+-   **Speed.** Schedules load in 0.3 seconds with no page reloads or CAPTCHAs.
+-   **Accuracy.** Full teacher names, lesson numbers, classrooms, and subgroup details—all in a single message.
+-   **Reliability.** Official university API integration + multi-level caching. Even if the BFU server is down, the bot displays the last saved data with an honest warning.
+-   **Comfort.** Bilingual interface (🇷🇺/🇬🇧), adaptive menu, and support for any date: today, tomorrow, this week, or any custom day in the past or future.
+-   **Free Forever.** No subscriptions, hidden fees, or request limits.
 
-## 🛠 Технологическая основа
+## 🛠 Tech Stack
 
-Проект построен на современном стеке, обеспечивающем стабильность и масштабируемость:
+The project is built on a modern stack ensuring stability and scalability:
 
--   **Aiogram 3.x** — асинхронная обработка тысяч одновременных запросов
--   **curl_cffi** — обход защитных механизмов и имитация браузерного трафика для стабильной работы с API
--   **SQLite + Persistent Storage** — надёжное хранение пользовательских настроек и кэша расписаний
--   **Railway** — облачный хостинг с автоматическим масштабированием и мониторингом
+-   **Aiogram 3.x** — asynchronous handling of thousands of concurrent requests
+-   **curl_cffi** — bypassing protection mechanisms and mimicking browser traffic for stable API interaction
+-   **SQLite + Persistent Storage** — reliable storage of user settings and schedule cache
+-   **Railway** — cloud hosting with auto-scaling and monitoring
 
-## 💡 История развития
+## 💡 Development History
 
-Бот начинался как личный инструмент для удобства одногруппников. За первый месяц проект вырос до полноценного сервиса:
+The bot started as a personal tool for classmates' convenience. Within its first month, it grew into a full-fledged service:
 
-1.  Получен официальный API-токен от IT-департамента БФУ для стабильного доступа к данным
-2.  Реализована система graceful degradation — бот не «падает» при сбоях, а продолжает работать на кэше
-3.  Добавлена поддержка английского языка для иностранных студентов
-4.  Внедрено многоуровневое кэширование, снизившее нагрузку на сервер университета на 80%
-5.  Создана система административных уведомлений для оперативного информирования пользователей
+1.  Received an official API token from the BFU IT Department for stable data access
+2.  Implemented graceful degradation — the bot doesn't crash during outages but continues operating on cached data
+3.  Added English language support for international students
+4.  Deployed multi-level caching, reducing load on the university server by 80%
+5.  Created an admin notification system for real-time user updates
 
-## 🤝 Сотрудничество с университетом
+## 🤝 University Collaboration
 
-Проект развивается в диалоге с IT-отделом БФУ. Регулярный обмен обратной связью помогает улучшать качество данных и оперативно решать технические вопросы. Это делает бот не просто сторонним инструментом, а частью экосистемы цифровой поддержки студентов университета.
+The project develops through ongoing dialogue with the BFU IT Department. Regular feedback exchange helps improve data quality and resolve technical issues promptly. This makes the bot not just a third-party tool, but part of the university's digital student support ecosystem.
 
 ---
 
