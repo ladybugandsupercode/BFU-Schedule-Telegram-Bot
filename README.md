@@ -1,5 +1,7 @@
 # 🎓 BFU Schedule Bot
 
+> **[🤖 Try the bot in Telegram](https://t.me/bfu_schedule_super_bot)**
+
 A Telegram bot providing instant access to up-to-date class schedules for students of BFU Im. Kant. This project was created as a direct response to the inconvenience of the official website: no ads, one-second navigation, and data always at your fingertips in your favorite messenger.
 
 ## ✨ Why Students Choose This Bot
